@@ -170,6 +170,7 @@ body {
   margin-bottom: 1em;
 }
 .section p { color: rgba(230,237,243,0.7); line-height: 1.75; }
+#about p + p { margin-top: 0.8em; }
 .section ul { list-style: none; }
 .section li { color: rgba(230,237,243,0.6); padding: 0.2em 0; line-height: 1.6; }
 .section li::before { content: '→  '; color: #2dd4bf; }
@@ -197,6 +198,8 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
+.experience-table th:nth-child(1) { width: 16%; }
+.experience-table th:nth-child(2) { width: 27%; }
 .experience-table tbody tr { transition: background 0.2s; }
 .experience-table tbody tr:hover td { background: rgba(45,212,191,0.04); }
 .experience-table em { color: rgba(255,255,255,0.3); font-size: 0.9em; }
@@ -274,6 +277,11 @@ body {
   .tagline { font-size: 0.9em; }
   .toc-inline a { font-size: 0.82em; }
   .section { padding: 1.5em; border-radius: 12px; }
-  .experience-table th, .experience-table td { font-size: 13px; padding: 0.5em; }
+  /* Experience: one stacked block per job instead of three narrow columns */
+  .experience-table thead { display: none; }
+  .experience-table, .experience-table tbody, .experience-table tr, .experience-table td { display: block; width: 100%; }
+  .experience-table tr { border-bottom: 1px solid rgba(255,255,255,0.1); padding: 0.8em 0; }
+  .experience-table td { border: none; font-size: 13px; padding: 0.2em 0; }
+  .experience-table td:first-child { color: #2dd4bf; }
   #pipelines ul ul { margin-left: 0.8em; }
 }

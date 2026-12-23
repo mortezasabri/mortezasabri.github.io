@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Morteza Sabri | Bioinformatician</title>
-  <meta name="description" content="Clinical bioinformatician building cancer genomics infrastructure for Molecular Tumor Boards at Universitätsmedizin Greifswald. NGS pipelines, somatic variant analysis, and multi-omics integration." />
+  <meta name="description" content="Clinical bioinformatician building cancer genomics infrastructure for Molecular Tumor Boards at Universitätsmedizin Greifswald. Automated NGS pipelines, assay validation, somatic variant analysis, and DNA methylation analysis." />
   <link rel="canonical" href="https://mortezasabri.github.io/" />
 
   <!-- Social preview cards -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://mortezasabri.github.io/" />
   <meta property="og:title" content="Morteza Sabri | Clinical Bioinformatician" />
-  <meta property="og:description" content="Clinical bioinformatician building cancer genomics infrastructure for Molecular Tumor Boards at Universitätsmedizin Greifswald. NGS pipelines, somatic variant analysis, and multi-omics integration." />
+  <meta property="og:description" content="Clinical bioinformatician building cancer genomics infrastructure for Molecular Tumor Boards at Universitätsmedizin Greifswald. Automated NGS pipelines, assay validation, somatic variant analysis, and DNA methylation analysis." />
   <meta property="og:image" content="https://mortezasabri.github.io/images/profile.jpg" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:creator" content="@mortezasabri" />
@@ -38,6 +38,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#interests">Interests</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#pipelines">Pipelines</a></li>
@@ -78,25 +79,27 @@
       <div class="glass-card">
         <div class="card-label">Tech Stack</div>
         <div class="tag-cloud">
+          <span class="glass-tag">Bash</span>
           <span class="glass-tag">R</span>
           <span class="glass-tag">Nextflow</span>
+          <span class="glass-tag">Apptainer</span>
           <span class="glass-tag">Docker</span>
-          <span class="glass-tag">Python</span>
-          <span class="glass-tag">Bash</span>
-          <span class="glass-tag">ICA CLI</span>
+          <span class="glass-tag">DRAGEN / ICA</span>
           <span class="glass-tag">TSO500</span>
-          <span class="glass-tag">Seurat</span>
+          <span class="glass-tag">cBioPortal</span>
           <span class="glass-tag">DESeq2</span>
+          <span class="glass-tag">Seurat</span>
         </div>
       </div>
 
       <div class="glass-card wide">
         <div class="card-label">Current Work</div>
         <ul>
+          <li>End-to-end automation of tumor sequencing analysis, from a new batch to delivered reports</li>
           <li>Enhancement of MIRACUM-Pipe (somatic variant pipeline, WES &amp; targeted panel) — Greifswald × Rostock</li>
-          <li>TSO500 somatic panel automation on Illumina ICA/ICI</li>
-          <li>Methylome-based glioblastoma subgroup classification</li>
-          <li>AI-assisted oncogenic evidence aggregation for MTB reporting</li>
+          <li>Panel, exome, and genome analysis with DRAGEN on Illumina ICA</li>
+          <li>Validation of clinical NGS assays against reference standards</li>
+          <li>DNA methylation analysis of glioblastoma and melanoma</li>
         </ul>
       </div>
     </div>
@@ -105,7 +108,13 @@
     <section id="about" class="section">
       <h2>About Me</h2>
       <p>
-        I trained as a biologist and now build the bioinformatics infrastructure that turns complex omics datasets into actionable clinical and biological insight. Currently, I work as a Bioinformatician at Universitätsmedizin Greifswald (Institute of Molecular Genomics &amp; Institute of Bioinformatics), where I build and maintain clinical cancer genomics infrastructure for the Molecular Tumor Board—including enhancement of <a href="https://github.com/AG-Boerries/MIRACUM-Pipe" target="_blank"><strong>MIRACUM-Pipe</strong></a> in collaboration with colleagues at University Medical Center Rostock, TSO500 somatic variant workflow automation, reference-standard validation of clinical NGS assays, and methylome-based glioblastoma classification. Since 2017, I've developed and optimized pipelines for bulk and single-cell RNA sequencing, DNA methylation analysis, and genome assembly—combining hands-on wet-lab experience with advanced computational expertise. I also authored <a href="https://github.com/mortezasabri/goiExplorer" target="_blank"><strong>goiExplorer</strong></a>, an R package for interactive gene-of-interest exploration from count matrices or Salmon outputs.
+        I trained as a biologist and now build the bioinformatics infrastructure that turns complex omics datasets into actionable clinical and biological insight. Currently, I work as a Bioinformatician at Universitätsmedizin Greifswald (Institute of Molecular Genomics &amp; Institute of Bioinformatics), where I build and maintain clinical cancer genomics infrastructure for the Molecular Tumor Board. That covers the whole path: automated analysis of tumor sequencing in the cloud and on local servers, the enhancement of <a href="https://github.com/AG-Boerries/MIRACUM-Pipe" target="_blank" rel="noopener noreferrer"><strong>MIRACUM-Pipe</strong></a> in collaboration with colleagues at University Medical Center Rostock, and the reference-standard validation that shows what each assay can and cannot detect. Alongside this, I analyze DNA methylation in glioblastoma and melanoma.
+      </p>
+      <p>
+        <strong>I designed and built an automated pipeline for tumor sequencing analysis on Illumina Connected Analytics (ICA).</strong> Starting from a folder of sequencing files, it recognizes the samples, checks their quality, prepares the sample sheet, uploads the data, starts the matching DRAGEN analysis for <strong>TSO500 panels, exomes, and genomes</strong>, follows the run, and downloads and archives the results. What used to be a series of manual steps is now <strong>one command with a complete audit trail</strong>.
+      </p>
+      <p>
+        Since 2017, I've developed and optimized pipelines for bulk and single-cell RNA sequencing, DNA methylation analysis, and genome assembly—combining hands-on wet-lab experience with advanced computational expertise. I also authored <a href="https://github.com/mortezasabri/goiExplorer" target="_blank" rel="noopener noreferrer"><strong>goiExplorer</strong></a>, an R package for interactive gene-of-interest exploration, and publish open teaching material such as my <a href="https://github.com/mortezasabri/rnaseq-workshop" target="_blank" rel="noopener noreferrer"><strong>RNA-seq workshop</strong></a>.
       </p>
     </section>
 
@@ -134,7 +143,7 @@
           <tr>
             <td>Oct 2025 – Present</td>
             <td>Bioinformatician, Universitätsmedizin Greifswald<br><em>Institute of Molecular Genomics &amp; Institute of Bioinformatics</em></td>
-            <td>Clinical cancer genomics for Molecular Tumor Board (MTB). Enhancement and maintenance of MIRACUM-Pipe (somatic variant pipeline for whole-exome and targeted panel sequencing — SNV/InDel/CNV/LoH) in collaboration with colleagues at University Medical Center Rostock. Automation of TSO500 somatic variant analysis on Illumina ICA/ICI, methylome-based glioblastoma subgroup classification, and AI-assisted oncogenic evidence aggregation for MTB reporting. Design and execution of reference-standard validation studies for clinical NGS workflows, delivered as versioned SOPs and standalone reproducibility packages.</td>
+            <td>Clinical cancer genomics for the Molecular Tumor Board (MTB). Design of an end-to-end workflow that takes a sequencing batch from input checks and quality control through analysis to delivered reports. Automation of panel, exome, and genome analysis with DRAGEN on Illumina ICA. Enhancement and maintenance of MIRACUM-Pipe (somatic variant pipeline for whole-exome and targeted panel sequencing) in collaboration with colleagues at University Medical Center Rostock. Integration of the PM4Onco cBioPortal for reviewing results. Design and execution of reference-standard validation studies for clinical NGS workflows, delivered as versioned SOPs and standalone reproducibility packages. DNA methylation analysis of glioblastoma and melanoma.</td>
           </tr>
           <tr><td>Jan 2025 – Apr 2025</td><td>Bioinformatician, RWTH Aachen University</td><td>Focused on epigenomics & transcriptomics in mice and humans.</td></tr>
           <tr><td>Nov 2023 – Nov 2024</td><td>Bioinformatician, Technical University of Munich</td><td>Optimized bulk & single-cell RNA-Seq workflows.</td></tr>
@@ -147,54 +156,98 @@
       </table>
     </section>
 
+    <!-- Education -->
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <ul>
+        <li><strong>M.Sc. Biology (Genetics)</strong>, University of Sistan and Baluchestan, Iran (2015 – 2019)</li>
+        <li><strong>B.Sc. Cellular and Molecular Biology (Genetics)</strong>, Islamic Azad University, Iran (2011 – 2014)</li>
+      </ul>
+    </section>
+
     <!-- Selected Projects -->
     <section id="projects" class="section">
       <h2>Selected Projects</h2>
       <ul>
         <li>
-          <strong><a href="https://github.com/AG-Boerries/MIRACUM-Pipe" target="_blank">MIRACUM-Pipe</a> — clinical maintenance &amp; adaptation</strong>
+          <strong>Clinical Sequencing Workflow — from new batch to delivered report</strong>
           <p class="project-desc">
-            Originally developed by AG Boerries (University Medical Center Freiburg). I maintain and adapt it for Molecular Tumor Board (MTB)
-            use at Universitätsmedizin Greifswald, in collaboration with colleagues at University Medical Center Rostock — QC tuning,
-            reporting modules, and institutional workflow integration. MIRACUM-Pipe detects somatic SNVs, InDels, CNVs,
-            and LoH from whole-exome and targeted panel sequencing data, and generates automated clinical PDF reports, integrating functional prediction
-            and annotation databases. Stack: R, Bash, Docker.
-          </p>
-        </li>
-        <li>
-          <strong>VCF Concordance Toolkit — validation &amp; pipeline comparison</strong>
-          <p class="project-desc">
-            General-purpose VCF-vs-VCF comparison engine underpinning the reference-standard validation studies above.
-            Supports stratified concordance by variant class, target-region and block-list handling, and a containerized
-            GA4GH hap.py engine mode alongside the in-house comparator. Also drives orchestration for running alternative
-            analysis pipelines on the same input and reporting callset agreement — framed as agreement between pipelines
-            rather than sensitivity, since neither side constitutes a validated reference. Stack: Bash, containerized tooling.
+            An orchestrator that connects the steps of tumor sequencing analysis into one workflow: it finds a new batch,
+            checks the files and sample information, runs quality control, starts the analysis pipelines (DRAGEN on Illumina ICA
+            and MIRACUM-Pipe), compares their variant calls, and delivers the reports. Designed to run without supervision:
+            every stage can be resumed, problems are flagged for review, and quality control leaves an audit trail.
+            Stack: Bash, Illumina ICA CLI, REST APIs, systemd.
             <br><em>Built on clinical infrastructure; not publicly hosted.</em>
           </p>
         </li>
         <li>
-          <strong><a href="https://github.com/mortezasabri/goiExplorer" target="_blank">goiExplorer (R package)</a></strong>
+          <strong><a href="https://github.com/AG-Boerries/MIRACUM-Pipe" target="_blank" rel="noopener noreferrer">MIRACUM-Pipe</a> — clinical maintenance &amp; adaptation</strong>
           <p class="project-desc">
-            Developed this R package for interactive gene-of-interest exploration, enabling users to upload count
-            matrix or Salmon (quant.sf) files and visualize expression patterns through built-in plotting functions.<br>
-            Features include easy installation via GitHub, comprehensive documentation, and unit tests.<br>
-            <strong>🎥 Demo:</strong> <a href="https://youtu.be/pq5Wg64rjAU" target="_blank">Watch on YouTube</a><br>
+            Originally developed by AG Boerries (University Medical Center Freiburg). I maintain and adapt it for Molecular Tumor Board (MTB)
+            use at Universitätsmedizin Greifswald, in collaboration with colleagues at University Medical Center Rostock. My work includes
+            faster read trimming and quality control with fastp, better use of multiple CPU cores, RNA fusion detection, additional tumor
+            mutational burden reporting, annotation that no longer depends on external servers, and input checks that stop faulty runs early.
+            Stack: R, Bash, Singularity/Apptainer.
           </p>
         </li>
-        <li><strong>Bulk RNA-Seq Analysis and Visualization</strong>
-          <p class="project-desc">Designed and optimized RNA-Seq pipelines for cardiovascular datasets using DESeq2, edgeR, and clusterProfiler.</p>
+        <li>
+          <strong>Assay Validation &amp; VCF Concordance Toolkit</strong>
+          <p class="project-desc">
+            A series of validation studies for targeted panel, exome, and germline workflows, using public (GIAB) and commercial reference
+            standards. They share one comparison tool that I wrote, with separate modes for scoring against a truth set, against another
+            assay, or between two equal callsets, so that agreement is never reported as sensitivity. It handles target regions and
+            block lists and includes a containerized GA4GH hap.py mode. Stack: Bash, bcftools, RTG Tools, hap.py.
+            <br><em>Built on clinical infrastructure; not publicly hosted.</em>
+          </p>
         </li>
-        <li><strong>Additional analysis for revised paper</strong>
-          <p class="project-desc">Performed multivariate integrative method (<a href="https://doi.org/10.1186/s12859-017-1553-8">MINT</a>) analysis to polish a <a href="https://www.nature.com/articles/s41598-021-92720-z">paper</a> for Scientific Reports. <a href="https://github.com/mortezasabri/mortezasabri.github.io/blob/main/docs/mint.pdf">Results</a></p>
+        <li>
+          <strong>TSO500 Variant Catalog</strong>
+          <p class="project-desc">
+            A searchable reference of the coding variants the TruSight Oncology 500 panel can detect, each with its protein change and
+            the clinical evidence known for it in OncoKB, CIViC, and ClinVar. It lets a called variant be looked up directly.
+            Stack: Bash, snpEff, bcftools, REST APIs.
+            <br><em>Contains licensed data; not publicly hosted.</em>
+          </p>
         </li>
-        <li><strong>Single-cell RNA-Seq Data Integration</strong>
-          <p class="project-desc">Processed and visualized scRNA-Seq data for disease modeling projects using Seurat and SingleCellExperiment.</p>
+        <li>
+          <strong>cBioPortal for the Molecular Tumor Board</strong>
+          <p class="project-desc">
+            Deployment of the <a href="https://github.com/PM4Onco/MTB-cbioportal" target="_blank" rel="noopener noreferrer">PM4Onco MTB-cBioPortal</a>
+            and its integration with MIRACUM-Pipe, so that variants, copy number changes, biomarkers, and the PDF report can be reviewed in one place.
+            Stack: Docker Compose, Bash.
+          </p>
         </li>
-        <li><strong>Methylation Array Analysis</strong>
-          <p class="project-desc">Performed DNA methylation analysis on clinical postpartum depression samples using minfi and ChAMP. <a href="https://github.com/mortezasabri/mortezasabri.github.io/blob/main/scripts/methArray.R">Script</a></p>
+        <li>
+          <strong>Methylome Pipeline — glioblastoma &amp; melanoma</strong>
+          <p class="project-desc">
+            Nextflow pipeline for Illumina methylation arrays, from raw IDAT files to an HTML report, with a set of studies built around it:
+            glioblastoma subtypes, response to immune checkpoint inhibition in melanoma, and copy number profiles from methylation data.
+            Stack: Nextflow, R (minfi, limma, DMRcate, conumee2).
+          </p>
         </li>
-        <li><strong>Genome Assembly Collaboration</strong>
-          <p class="project-desc">Participated in the genome assembly and annotation of the fish species <em>Gambusia holbrooki</em> using SPAdes and QUAST.</p>
+        <li>
+          <strong><a href="https://github.com/mortezasabri/rnaseq-workshop" target="_blank" rel="noopener noreferrer">RNA-seq Workshop</a> — open teaching pipeline</strong>
+          <p class="project-desc">
+            A short introduction to bulk RNA-seq built on one public dataset. A single command runs everything from FASTQ files to
+            differential expression and pathway enrichment, and produces every figure in the
+            <a href="https://mortezasabri.github.io/rnaseq-workshop/" target="_blank" rel="noopener noreferrer">slides</a>.
+            Stack: Bash, R/Bioconductor, Quarto.
+          </p>
+        </li>
+        <li>
+          <strong><a href="https://github.com/mortezasabri/goiExplorer" target="_blank" rel="noopener noreferrer">goiExplorer (R package)</a></strong>
+          <p class="project-desc">
+            Interactive gene-of-interest exploration: upload a count matrix or Salmon (quant.sf) files and visualize expression patterns
+            through built-in plotting functions. Installable from GitHub, with documentation and unit tests.
+            <a href="https://youtu.be/pq5Wg64rjAU" target="_blank" rel="noopener noreferrer">Watch the demo on YouTube</a>.
+          </p>
+        </li>
+        <li>
+          <strong>Earlier work</strong>
+          <p class="project-desc"><strong>Bulk and single-cell RNA-Seq:</strong> pipelines for cardiovascular datasets and disease modeling, using DESeq2, edgeR, clusterProfiler, Seurat, and SingleCellExperiment.</p>
+          <p class="project-desc"><strong>Methylation arrays:</strong> analysis of clinical postpartum depression samples using minfi and ChAMP. <a href="https://github.com/mortezasabri/mortezasabri.github.io/blob/main/scripts/methArray.R">Script</a></p>
+          <p class="project-desc"><strong>Analysis for a revised paper:</strong> multivariate integration (<a href="https://doi.org/10.1186/s12859-017-1553-8">MINT</a>) for a <a href="https://www.nature.com/articles/s41598-021-92720-z">paper</a> in Scientific Reports. <a href="https://github.com/mortezasabri/mortezasabri.github.io/blob/main/docs/mint.pdf">Results</a></p>
+          <p class="project-desc"><strong>Genome assembly:</strong> assembly and annotation of the fish species <em>Gambusia holbrooki</em> using SPAdes and QUAST.</p>
         </li>
       </ul>
     </section>
@@ -204,13 +257,13 @@
     <section id="skills" class="section">
       <h2>Skills</h2>
       <ul>
-        <li><strong>Bioinformatics:</strong> Bulk &amp; scRNA-Seq, Methylation arrays, ChIP-Seq, Methyl-Seq, Genome assembly, TSO500 somatic variant panel, WES &amp; targeted panel (MIRACUM-Pipe), assay validation &amp; concordance benchmarking</li>
+        <li><strong>Bioinformatics:</strong> Bulk &amp; scRNA-Seq, Methylation arrays, ChIP-Seq, Methyl-Seq, Genome assembly, TSO500 somatic variant panel, WES &amp; targeted panel (MIRACUM-Pipe, DRAGEN), assay validation &amp; concordance benchmarking</li>
         <li><strong>Programming:</strong> R (proficient), <a href="https://www.linkedin.com/learning/certificates/51acdfdd6b47b7e9ea3e01ff81405e565270b947ee1eb015ab79d7042e4e1a13" target="_blank">Shell</a> (intermediate), Python (basic), Git/GitHub, LaTeX, Markdown, MATLAB (basic)</li>
-        <li><strong>Analysis:</strong> Statistical modeling, differential expression, visualization, somatic variant calling &amp; annotation</li>
-        <li><strong>Infrastructure:</strong> Nextflow, Docker/Singularity, Illumina ICA/ICI CLI &amp; DRAGEN, hap.py/GA4GH benchmarking, REST API integration, systemd services, workflow automation</li>
-        <li><strong>Softwares:</strong> VS Code, Jupyter Notebook, Trailmaker, Galaxy, SPSS, CLC Genomics Workbench</li>
+        <li><strong>Analysis:</strong> Statistical modeling, differential expression, differential methylation, visualization, somatic variant calling &amp; annotation</li>
+        <li><strong>Infrastructure:</strong> Nextflow &amp; nf-core/sarek, Docker, Singularity/Apptainer, Illumina ICA/ICI CLI &amp; DRAGEN, cBioPortal, hap.py/GA4GH benchmarking, REST API integration, systemd services, workflow automation</li>
+        <li><strong>Software:</strong> VS Code, Jupyter Notebook, Trailmaker, Galaxy, SPSS, CLC Genomics Workbench</li>
         <li><strong>HPC:</strong> Sherlock cluster (Stanford University, via collaboration), RWTH Aachen cluster, and Greifswald HPC</li>
-        <li><strong>Tools:</strong> Bowtie2, STAR, Salmon, limma, Bioconductor, MIRACUM-Pipe, etc.</li>
+        <li><strong>Tools:</strong> GATK4/Mutect2, VEP, bcftools, samtools, fastp, bwa-mem2, Bowtie2, STAR, HISAT2, Salmon, limma, Bioconductor, etc.</li>
         <li><strong>Wet lab:</strong> RNA/DNA isolation, PCR/qRT-PCR, primer design and optimization, electrophoresis</li>
         <li><strong>Computer Science:</strong> Programming Foundations (<a href="https://www.linkedin.com/learning/certificates/e544aad3694c6338455ef1722f24c58452a41ef60589aaae8e5450f1573ebdeb" target="_blank">Fundamentals</a> and <a href="https://www.linkedin.com/learning/certificates/662efb9295586aa5d7ee2dd30e1c42667d589c62cc8a51a61528001a31278032" target="_blank">Beyond</a>, <a href="https://www.linkedin.com/learning/certificates/459ae88968fd5c9d4e6aab1ac80a7c3c2127cfba90945a47dd10e6cd62012501" target="_blank">Fuzzy Logic</a>)</li>
         <li><strong>Transferable & Soft Skills:</strong> Scientific writing, teaching & mentoring, workshop design & delivery, open science & reproducibility, FAIR data management, teamwork & communication</li>
@@ -223,20 +276,21 @@
       <ul>
         <li><strong>Somatic Variant Analysis, WES &amp; Targeted Panel (MIRACUM-Pipe)</strong>
           <ul>
-            <li>Input: paired tumor/normal FASTQ files (Illumina whole-exome or targeted panel)</li>
-            <li>Alignment: BWA-MEM; duplicate marking: Picard/GATK</li>
-            <li>Variant calling: SNV/InDel (Mutect2, VarScan2), CNV (CNVkit), LoH detection</li>
-            <li>Annotation: ANNOVAR, CIViC, OncoKB, functional prediction databases</li>
-            <li>Output: automated clinical PDF report for Molecular Tumor Board; collaboration with University Medical Center Rostock</li>
+            <li>Input: tumor FASTQ files (Illumina whole-exome or targeted panel), with matched normal and RNA where available</li>
+            <li>Quality control and trimming: fastp; alignment: bwa-mem2; processing: GATK4, samtools</li>
+            <li>Variant calling: SNV/InDel (Mutect2), CNV (Control-FREEC), RNA fusions (FusionCatcher)</li>
+            <li>Biomarkers: TMB, MSI (MSIsensor2), HRD (Sequenza)</li>
+            <li>Annotation: VEP with functional prediction databases</li>
+            <li>Output: automated clinical PDF report and cBioPortal study for the Molecular Tumor Board; collaboration with University Medical Center Rostock</li>
           </ul>
         </li>
-        <li><strong>TSO500 Somatic Panel (Illumina ICA/ICI Automation)</strong>
+        <li><strong>Tumor Sequencing on Illumina ICA (DRAGEN Automation)</strong>
           <ul>
-            <li>Input: FASTQ files from TSO500 targeted somatic panel (DNA + RNA)</li>
-            <li>Sample sheet validation and automated ICA/ICI workflow submission via CLI</li>
-            <li>DRAGEN TSO500 pipeline: SNV/InDel, CNV, TMB, MSI, gene fusions</li>
-            <li>QC filtering (coverage thresholds, contamination checks) and audit tracking</li>
-            <li>Output: structured variant reports for clinical MTB review</li>
+            <li>Input: FASTQ files from the TSO500 panel (DNA + RNA), exomes, or genomes, also mixed in one batch</li>
+            <li>File and sample checks, quality control with read-count and base-quality limits, sample sheet generation</li>
+            <li>Upload, launch of the matching DRAGEN pipeline, monitoring, download, and archiving</li>
+            <li>Results: SNV/InDel, CNV, TMB, MSI, HRD, and gene fusions, depending on the assay</li>
+            <li>Output: result archive and an audit trail of every quality check and submission</li>
           </ul>
         </li>
         <li><strong>Assay Validation &amp; Concordance Benchmarking</strong>
@@ -244,16 +298,17 @@
             <li>Input: sequencing data from reference-standard materials (GIAB and commercial ddPCR-certified controls)</li>
             <li>Truth-set selection and scoping; target-region and block-list handling</li>
             <li>Stratified concordance analysis by variant class, with caller-mode, allele-frequency, and systematic-noise confounders tested rather than assumed</li>
-            <li>Comparison engines: GA4GH-conformant hap.py (containerized) alongside an in-house VCF-vs-VCF engine shared across studies</li>
+            <li>Comparison engines: RTG vcfeval and GA4GH hap.py (containerized), behind one tool shared across studies</li>
             <li>Output: versioned SOP and standalone reproducibility package per study</li>
           </ul>
         </li>
-        <li><strong>Methylome Classification (Glioblastoma Subgroups)</strong>
+        <li><strong>Methylome Analysis (Glioblastoma &amp; Melanoma)</strong>
           <ul>
-            <li>Input: raw IDAT files (Illumina EPIC/450k arrays) from brain tumor samples</li>
-            <li>Preprocessing: minfi / ChAMP (normalization, QC, batch correction)</li>
-            <li>Classification: reference-based methylation classifier (Heidelberg CNS classifier)</li>
-            <li>Output: subgroup assignment and copy number profile for clinical reporting</li>
+            <li>Input: raw IDAT files (Illumina 450K, EPIC, and EPICv2 arrays)</li>
+            <li>Preprocessing: minfi (normalization, QC, probe filtering)</li>
+            <li>Analysis: differentially methylated positions and regions (limma, DMRcate), consensus clustering, annotation</li>
+            <li>Copy number profiles from methylation data: conumee2</li>
+            <li>Output: self-contained HTML report</li>
           </ul>
         </li>
         <li><strong>Bulk RNA-Seq (and polyA/ncRNA-Seq)</strong>
@@ -284,7 +339,6 @@
         <li><strong>Methyl-Seq and ChIP-Seq</strong>
           <ul>
             <li>Input: raw FASTQ files from Human and Mouse</li>
-            <li>Mapping: STAR</li>
             <li>Peak calling and downstream analysis: ChIPseeker, DESeq2, GO, ReactomePA</li>
           </ul>
         </li>
@@ -294,6 +348,12 @@
     <!-- Teaching & Workshops -->
     <section id="teaching" class="section">
       <h2>Teaching &amp; Outreach</h2>
+      <p><strong>Open teaching material (2026)</strong></p>
+      <ul>
+        <li><a href="https://github.com/mortezasabri/rnaseq-workshop" target="_blank" rel="noopener noreferrer">Introduction to RNA-seq analysis</a> — <a href="https://mortezasabri.github.io/rnaseq-workshop/" target="_blank" rel="noopener noreferrer">slides</a> and a pipeline from FASTQ files to pathway enrichment.</li>
+        <li>Introduction to single-cell RNA-seq — hands-on R/Bioconductor notebooks, from a first dataset to a published case study.</li>
+        <li>Cancer variant calling with nf-core/sarek — a training kit that students can run on their own computer.</li>
+      </ul>
       <p>Delivered <strong>10+ onsite workshops</strong> (2019–2023) on R programming, RNA-Seq analysis, and Linux/Shell scripting, including at NIGEB.</p>
       <ul>
         <li>“Introduction to R for Biologists” — R basics, data wrangling, and visualization.</li>
@@ -343,7 +403,7 @@
 
     <!-- Footer -->
     <footer class="footer">
-      <p>Last updated: July 2026</p>
+      <p>Last updated: December 2026</p>
       <p>This portfolio is a curated selection of my bioinformatics and data science work. I am open to collaborations and new opportunities!</p>
     </footer>
   </main>
